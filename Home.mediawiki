@@ -1,2 +1,4 @@
 =SYSTEM VOTE=
 [[Système de vote unique transférable]]
+
+[[Système de vote ballon d’or]]
