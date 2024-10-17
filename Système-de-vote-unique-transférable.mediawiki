@@ -1,5 +1,3 @@
 ==Fonctionnement de ce système de vote==
 
-[[Fonctionnement | https://fr.wikipedia.org/wiki/Scrutin_%C3%A0_vote_unique_transf%C3%A9rable#Fonctionnement]]
-
-[[Exemple | https://fr.wikipedia.org/wiki/Scrutin_%C3%A0_vote_unique_transf%C3%A9rable#Exemple]]
+Vidéo explicatif: [[vidéo | https://www.youtube.com/watch?v=P38Y4VG1Ib]]
